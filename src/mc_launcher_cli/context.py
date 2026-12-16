@@ -2,6 +2,7 @@ import os
 from importlib import metadata
 from pathlib import Path
 
+from mc_launcher_cli.dicts import Config
 from mc_launcher_cli.other import load_config
 
 
@@ -53,7 +54,7 @@ class HELPING_MESSAGE:
 
 # Initialization
 VERSION = metadata.version("mc-launcher-cli")
-CONFIG = load_config(CONFIG_FILE)
+CONFIG: Config = load_config(CONFIG_FILE)
 
 class PROJECT_DATA:
     DIR: Path = Path(os.environ["LOCALAPPDATA"]) / CONFIG["project"]["organization"] / CONFIG["project"]["name"]

@@ -52,7 +52,7 @@ class HELPING_MESSAGE:
             VERSION_ID = "Minecraft version ID"
 
 # Initialization
-VERSION = metadata.version("mc_launcher_cli")
+VERSION = metadata.version("mc-launcher-cli")
 CONFIG = load_config(CONFIG_FILE)
 
 class PROJECT_DATA:

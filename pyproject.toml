@@ -1,5 +1,5 @@
 [project]
-name = "mc_launcher_cli"
+name = "mc-launcher-cli"
 version = "0.1"
 description = "Minecraft Launcher Command Line"
 authors = [

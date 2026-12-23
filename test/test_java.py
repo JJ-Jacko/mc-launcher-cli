@@ -1,8 +1,8 @@
 from typing import List
 from unittest import TestCase
 
-from mc_launcher_cli.env import get_javas
 from mc_launcher_cli.datas import Java
+from mc_launcher_cli.service import get_javas
 
 
 class TestJava(TestCase):

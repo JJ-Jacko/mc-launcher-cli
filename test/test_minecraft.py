@@ -1,8 +1,8 @@
 from typing import List
 from unittest import TestCase
 
-from mc_launcher_cli.env import get_minecrafts
 from mc_launcher_cli.datas import Minecraft
+from mc_launcher_cli.service import get_minecrafts
 
 
 class TestMinecraft(TestCase):

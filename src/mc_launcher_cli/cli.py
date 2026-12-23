@@ -3,10 +3,10 @@ import argparse
 from mc_launcher_cli import context
 from mc_launcher_cli.cli_help import CLIArgumentParser
 from mc_launcher_cli.env import init_project_data
-from mc_launcher_cli.env import get_javas
-from mc_launcher_cli.env import get_minecrafts
 from mc_launcher_cli.log import get_logger
 from mc_launcher_cli.service import print_table
+from mc_launcher_cli.service import get_javas
+from mc_launcher_cli.service import get_minecrafts
 
 
 def list_java(args: argparse.Namespace):
